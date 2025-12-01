@@ -1,0 +1,29 @@
+ET580 Project Documentation
+
+Instructions:
+A. Write the group number and full names of all active group members.
+B. Write the name of each file and who contributed.
+C. State ALL known problems or incomplete features of the project.
+D. In each .cpp file write a single line comment next to each function stating who contributed.
+-------------------------------------------------------------------------------------------
+
+A. Group Members: Stefon Sauers, Jake Yee, Sean S : Group number: 7
+
+MC= Main coder
+CC= Editor/ Code checker/ Correcter/ Unit tester
+SC= Side coder
+Note: ordered from greatest to least.
+B. Files : Contributors
+1. Algorithms.h     : Stefon Sauers (MC)(CC)
+2. Algorithms.cpp   : Stefon Sauers (MC)(CC)
+3. Container.h      : Stefon Sauers(MC)(CC), Jake Yee(CC), Sean S(CC)
+4. Container.cpp    : Jake Yee(MC)(CC), Stefon(SC)(CC). Sean s (CC)
+5. Files.h          : Sean S(MC)(CC), Jake Yee(SC)
+6. Files.cpp        : Sean S(MC)(CC), Jake Yee(SC)
+7. Makefile         : Jake Yee(MC)(CC), Sean S(CC)(SC), Stefon Sauers(SC)
+8. driver_phase1.cpp: Sean S(MC), Jake Yee(SC)(CC) 
+9. driver_phase2.cpp: Jake Yee(MC)(CC), Sean S(SC), Stefon Sauers(CC)
+10.driver_phase3.cpp: Stefon Sauers(MC)(CC)
+11.Final_driver.cpp :Stefon Sauers(MC), Jake Yee(SC) = Sean S(SC)
+
+C. Known Problems or Incomplete Code
